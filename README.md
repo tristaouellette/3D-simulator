@@ -1,15 +1,15 @@
-# Studio Form — Movement Laboratory
+# Hope & Joy — Educational Boutique Concept
 
-A small dance-learning site with three interactive 3D lessons: a pirouette, body roll, and leap. Start at `index.html`, choose a move, then use its step preview, playback, speed control, and camera views to study the movement.
+An educational redesign of the existing interactive website, adapted to Hope & Joy, a Fairfield, Connecticut boutique. It features a responsive boutique landing page, curated category links, and an interactive personalization preview inspired by Hope & Joy's custom products.
 
 ## Run it
 
-Open `index.html` in a current browser while connected to the internet. The studio uses Three.js and display fonts from public CDNs, and the landing page uses a photo hosted by Unsplash.
+Open `index.html` in a current browser while connected to the internet. Product photography and fonts load from Hope & Joy's public website and Google Fonts. The educational disclaimer appears at the top of both pages.
 
-## Lessons
+## Interactive features
 
-- **Pirouette:** prepare in fourth, rise on the left foot into right passé with beach-ball arms, turn once, then return to the preparation pose.
-- **Body roll:** find a comfortable base, let the wave travel from chest through ribs to hips, then finish tall.
-- **Leap:** prepare with a soft plié, open into a split leap, and land with control.
+- Browse category tiles linked to Hope & Joy's live shop.
+- Preview a personalized pouch by entering a name and selecting a color and charm.
+- Navigate between the boutique landing page and personalization studio.
 
-Every lesson has three clickable previews. Select a step to play that section, use **Play movement** for the full sequence, and drag or scroll in the studio to adjust the view.
+This student concept is not the official website and does not take orders.
